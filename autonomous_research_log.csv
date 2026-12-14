@@ -1,0 +1,4 @@
+research_id,member,question,keywords,site_database,refinements,selection_criterion,sources_selected,date
+R1,DA,Le relaxed look-ahead degrade-t-il la convergence du LMS ?,relaxed look-ahead pipelined LMS,Web (indexations IEEE),ajout Shanbhag Parhi 1993,"article original, revise par les pairs",S01,2026-12-12
+R2,DA,L'arrondi ou la troncature change-t-il l'erreur du LMS en virgule fixe ?,LMS finite precision rounding truncation steady-state error,Web,ajout roundoff analysis LMS,"analyse de l'erreur, revue a comite",S02;S04,2026-12-12
+R3,DA,Comment ecrire le VHDL pour que Vivado utilise bien les DSP48 ?,DSP48E1 pipeline registers UG479,docs.amd.com,UG949 coding for DSP inference,document du fabricant,S03,2026-12-12

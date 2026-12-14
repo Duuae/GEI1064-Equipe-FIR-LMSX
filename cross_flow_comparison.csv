@@ -1,0 +1,10 @@
+implementation_id,flow,source_activity,algorithm_variant,numeric_format,target_fpga,clock_constraint_ns,synthesis_stage,latency_cycles,II,throughput_Msps,critical_path_ns,WNS_ns,Fmax_MHz,LUT,FF,DSP,BRAM,source_report,original_or_reproduced,directly_comparable
+XF_A1_VHDL,VHDL (hand-written),Projet A1,A1 FIR-LMS,Fix16_14,xc7k160tfbg676-3,10,place_route_OOC,0,1,44.3,22.555,-12.555,44.3,664,112,10,0,03_TIMING_RESOURCES/A1_timing_summary.rpt,reproduced,B
+XF_A3_VHDL,VHDL (hand-written),Projet A3,A3 RLA+retiming,Fix16_14,xc7k160tfbg676-3,10,place_route_OOC,2,1,112.0,8.928,1.072,112.0,661,273,10,0,03_TIMING_RESOURCES/A3_timing_summary.rpt,reproduced,C
+XF_LABA_S0,HLS (Vitis HLS 2022.2),Lab A3 S0,"A1 FIR-LMS, sans directive",int32,xc7k160tfbg676-3,10,csynth_estimate,26-41,42,3.7,6.418 (estime),n/a,155.8,428,249,9,0,04_CROSS_FLOW/reports_reproduced/S0/fir_lms_csynth.rpt,reproduced,B
+XF_LABA_S1,HLS (Vitis HLS 2022.2),Lab A3 S1,"A1 FIR-LMS, unroll+partition",int32,xc7k160tfbg676-3,10,csynth_estimate,3,4,35.9,6.957 (estime),n/a,143.7,671,549,33,0,04_CROSS_FLOW/reports_reproduced/S1/fir_lms_csynth.rpt,reproduced,B
+XF_LABA_S3,HLS (Vitis HLS 2022.2),Lab A3 S3,"A1 FIR-LMS, pipeline II=1",int32,xc7k160tfbg676-3,10,csynth_estimate,0,1,45.6,21.910 (estime),n/a,45.6,650,321,33,0,04_CROSS_FLOW/reports_reproduced/S3/fir_lms_csynth.rpt,reproduced,B
+XF_LABB_B3,VHDL (Lab B3 RTL),Lab B3,FIR-LMS RTL structurel,Fix16 (Lab B),xc7k160tfbg676-3,10,place_route_OOC,ND,ND,60.2,16.62,-6.62,60.2,265,107,11,0,04_CROSS_FLOW/reports_reproduced/B3/resume.txt,reproduced,B
+HIST_LABB_B3,VHDL (Lab B3 RTL),Lab B3,FIR-LMS RTL structurel,Fix16 (Lab B),xc7k160tfbg484-2,10,place_route,ND,ND,56.1,17.822,-7.852,56.1,265,107,11,0,B3/B3/REPORTS/timing_summary.rpt,original,C
+HIST_LABA_S1,HLS (Vitis HLS 2022.2),Lab A3 S1,"A1 FIR-LMS, unroll+partition",int32,xc7k160tfbg484-2,10,csynth_estimate,3,4,35.7,7.004 (estime),n/a,142.8,671,677,33,0,Rapport Lab A3,original,C
+HIST_LABA_S3,HLS (Vitis HLS 2022.2),Lab A3 S3,"A1 FIR-LMS, pipeline II=1",int32,xc7k160tfbg484-2,10,csynth_estimate,0,1,41.6,24.016 (estime),n/a,41.6,650,321,33,0,Rapport Lab A3,original,C

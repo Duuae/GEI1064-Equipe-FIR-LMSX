@@ -1,0 +1,37 @@
+configuration,signal_group,word_length,fractional_bits,signed,rounding_mode,overflow_mode
+P0_ROUND_SAT,signaux x d y e mue,16,14,yes,round,sat
+P0_ROUND_SAT,poids w0..w4,16,14,yes,round,sat
+P0_ROUND_SAT,produits et somme FIR (precision complete),35,28,yes,exact,none
+P0_ROUND_SAT,accumulateur de mise a jour (precision complete avant arrondi),34,28,yes,exact,none
+P1_ROUND_SAT,signaux x d y e mue,14,12,yes,round,sat
+P1_ROUND_SAT,poids w0..w4,14,12,yes,round,sat
+P1_ROUND_SAT,produits et somme FIR (precision complete),31,24,yes,exact,none
+P1_ROUND_SAT,accumulateur de mise a jour (precision complete avant arrondi),30,24,yes,exact,none
+P1_TRUNC_SAT,signaux x d y e mue,14,12,yes,trunc,sat
+P1_TRUNC_SAT,poids w0..w4,14,12,yes,trunc,sat
+P1_TRUNC_SAT,produits et somme FIR (precision complete),31,24,yes,exact,none
+P1_TRUNC_SAT,accumulateur de mise a jour (precision complete avant arrondi),30,24,yes,exact,none
+P1_ROUND_WRAP,signaux x d y e mue,14,12,yes,round,wrap
+P1_ROUND_WRAP,poids w0..w4,14,12,yes,round,wrap
+P1_ROUND_WRAP,produits et somme FIR (precision complete),31,24,yes,exact,none
+P1_ROUND_WRAP,accumulateur de mise a jour (precision complete avant arrondi),30,24,yes,exact,none
+P1H_ROUND_SAT,signaux x d y e mue,14,13,yes,round,sat
+P1H_ROUND_SAT,poids w0..w4,14,12,yes,round,sat
+P1H_ROUND_SAT,produits et somme FIR (precision complete),31,26,yes,exact,none
+P1H_ROUND_SAT,accumulateur de mise a jour (precision complete avant arrondi),30,25,yes,exact,none
+P2_ROUND_SAT,signaux x d y e mue,12,10,yes,round,sat
+P2_ROUND_SAT,poids w0..w4,12,10,yes,round,sat
+P2_ROUND_SAT,produits et somme FIR (precision complete),27,20,yes,exact,none
+P2_ROUND_SAT,accumulateur de mise a jour (precision complete avant arrondi),26,20,yes,exact,none
+P2_TRUNC_SAT,signaux x d y e mue,12,10,yes,trunc,sat
+P2_TRUNC_SAT,poids w0..w4,12,10,yes,trunc,sat
+P2_TRUNC_SAT,produits et somme FIR (precision complete),27,20,yes,exact,none
+P2_TRUNC_SAT,accumulateur de mise a jour (precision complete avant arrondi),26,20,yes,exact,none
+P2_ROUND_WRAP,signaux x d y e mue,12,10,yes,round,wrap
+P2_ROUND_WRAP,poids w0..w4,12,10,yes,round,wrap
+P2_ROUND_WRAP,produits et somme FIR (precision complete),27,20,yes,exact,none
+P2_ROUND_WRAP,accumulateur de mise a jour (precision complete avant arrondi),26,20,yes,exact,none
+P2H_ROUND_SAT,signaux x d y e mue,12,11,yes,round,sat
+P2H_ROUND_SAT,poids w0..w4,12,10,yes,round,sat
+P2H_ROUND_SAT,produits et somme FIR (precision complete),27,22,yes,exact,none
+P2H_ROUND_SAT,accumulateur de mise a jour (precision complete avant arrondi),26,21,yes,exact,none

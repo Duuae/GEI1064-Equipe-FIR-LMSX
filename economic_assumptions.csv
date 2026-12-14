@@ -1,0 +1,15 @@
+parameter,value,unit,source
+R_E,100,$/h,enonce 15.2
+R_T,60,$/h,enonce 15.2
+maintenance_fraction_per_year,0.15,-,hypothese equipe
+maintenance_years,3,years,enonce 15.3
+alpha,0.3,-,enonce 15.6
+delta_C_unit,35,$/unit,"enonce 15.5, conditionnel"
+redesign_fraction_of_NRE,0.4,-,hypothese
+redesign_avoid_probability,0.5,-,hypothese
+C_NRE_R1,26000,$,calcule
+C_NRE_R2,28080,$,calcule
+C_opt,12800,$,calcule
+V_BE,365.7,units,C_opt/delta_C_unit
+V_BE_0.75,274.3,units,sensibilite
+V_BE_1.25,457.1,units,sensibilite

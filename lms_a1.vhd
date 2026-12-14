@@ -1,0 +1,28 @@
+library ieee;
+use ieee.std_logic_1164.all;
+use ieee.numeric_std.all;
+use work.fx_pkg.all;
+entity lms_a1 is
+  port (clk : in std_logic; x_in, d_in : in s16; y_out, e_out : out s16;
+        w0, w1, w2, w3, w4 : out s16);
+end entity;
+architecture rtl of lms_a1 is
+  signal xr, w : s16_arr := (others => (others => '0'));
+  signal xv : s16_arr;
+  signal y_c, e_c, g_c : s16;
+begin
+  xv(0) <= x_in;
+  gx : for k in 1 to 4 generate xv(k) <= xr(k); end generate;
+  y_c <= rnd_sat(dot(w, xv), 14);
+  e_c <= sat16(resize(d_in, 17) - resize(y_c, 17));
+  g_c <= rnd_sat(e_c, 2);
+  y_out <= y_c; e_out <= e_c;
+  w0 <= w(0); w1 <= w(1); w2 <= w(2); w3 <= w(3); w4 <= w(4);
+  process (clk) begin
+    if rising_edge(clk) then
+      xr(1) <= x_in;
+      for k in 2 to 4 loop xr(k) <= xr(k-1); end loop;
+      for i in 0 to 4 loop w(i) <= upd(w(i), g_c, xv(i)); end loop;
+    end if;
+  end process;
+end architecture;

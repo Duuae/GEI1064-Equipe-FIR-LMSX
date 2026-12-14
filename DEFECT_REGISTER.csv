@@ -1,0 +1,5 @@
+defect_id,date,description,reproduction,classification,root_cause,correction,regression_test,notification,status
+DEF-001,2026-12-12,HDL Model Composer impossible,Generer le HDL d'un modele,licence,Sysgen license checkout failed,"Flot VHDL ecrit a la main puis licence d'evaluation 90 j (expire 2027-03-14) et HDL genere le 2026-12-13",xsim 0 ecart vs CSV A0-A3; synthese MC A0-A3 (MC_results),Rapport sections 2 et 8,corrige (HDL MC non co-simule)
+DEF-002,2026-12-12,compute_project_metrics.m lisait mal timing_comparison.csv,Executer le script,script,apostrophes et readtable,"readlines + split, apostrophes retirees",Execution MATLAB OK,README,corrige
+DEF-003,2026-12-12,VHDL parametrique ne compilait pas (GHDL),ghdl -a,code,VHDL insensible a la casse: w cachait W,Constantes renommees WL/FR,0 ecart GHDL sur 5 configs,PROVENANCE,corrige
+DEF-004,2026-12-12,Vivado a echoue (script interne introuvable),Synthese P2R/P2T et B3,outil,erreur transitoire Vivado,Relance (un thread),Resultat P0R identique a A3,Rapport section 8,corrige

@@ -1,0 +1,19 @@
+quantity,value,unit,note
+C_NRE_R1,26000,$,NRE_R1.csv
+C_NRE_R2,28080,$,NRE_R2.csv
+C_maint_3y_R2,12636,$,15 % par an du NRE (hypothese)
+C_LC_eng_R2,40716,$,C_NRE + C_maint
+C_opt,12800,$,Optimisation_A1_A3 (hypothese d'heures)
+delta_C_unit,35,$/unit,seulement si passage M->S justifie
+V_BE,365.7,units,C_opt / delta_C_unit
+V_BE_0.75,274.3,units,sensibilite
+V_BE_1.25,457.1,units,sensibilite
+net_10_units,-12450,$,10*35 - C_opt
+net_100_units,-9300,$,
+net_1000_units,22200,$,
+C_reuse,8424,$,alpha=0.30
+B_reuse_NP1,19656,$,
+B_reuse_NP3,58968,$,
+B_reuse_NP5,98280,$,
+C_redesign,11232,$,40 % du NRE (hypothese)
+B_redesign_avoided,5616,$,probabilite 0.5; ne pas additionner avec le benefice unitaire

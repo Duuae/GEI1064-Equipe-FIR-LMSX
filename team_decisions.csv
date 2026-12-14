@@ -1,0 +1,6 @@
+decision_id,date,decision,options_considered,evidence,decided_by,status
+D1,2026-12-12,"A2: D1=5, D2=3 (contrat commun)",Autres delais non permis par l'enonce,Derivations_RLA_retiming.md,"Equipe: Douae Afroukh, Sokhna Oumy Seck, Ahmed Yassine Righi, Walid Ben Yahia",adopte
+D2,2026-12-12,A3: cut-set apres multiplicateurs et entre y et Sub_e,A2 seul (Tcp 15.1 ns),timing_comparison.csv,"Equipe: Douae Afroukh, Sokhna Oumy Seck, Ahmed Yassine Righi, Walid Ben Yahia",adopte
+D3,2026-12-12,"P_FINAL = P1_ROUND_SAT (14 bits, Q2.12)",P0 16 bits; P2 12 bits; TRUNC,chapter11_hardware.csv,"Equipe: Douae Afroukh, Sokhna Oumy Seck, Ahmed Yassine Righi, Walid Ben Yahia",adopte
+D4,2026-12-12,"Comparabilite cross-flow: classe B/C, jamais A",,cross_flow_comparison.csv,"Equipe: Douae Afroukh, Sokhna Oumy Seck, Ahmed Yassine Righi, Walid Ben Yahia",adopte
+D5,2026-12-12,"Recommandation finale: A3_FINAL (P1, ROUND, saturation)","A1, A2",final_decision.csv,"Equipe: Douae Afroukh, Sokhna Oumy Seck, Ahmed Yassine Righi, Walid Ben Yahia",adopte

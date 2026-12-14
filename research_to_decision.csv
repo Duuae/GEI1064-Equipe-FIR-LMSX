@@ -1,0 +1,4 @@
+research_id,member,source_ids,decision,status,effect,candidate_id
+R1,DA,S01,A2/A3: la forme RLA conserve l'adaptation,CONFIRMED,Ge A2/A3 24.97 dB contre 24.24 dB pour A1: la convergence finale est conservee; le MSE de depart plus eleve (3.7e-2 contre 3.1e-2) est coherent avec une adaptation legerement plus lente,C1
+R2,DA,S02;S04,Choix ROUND plutot que TRUNC (P_FINAL),CONFIRMED,La troncature ajoute un biais; nos mesures donnent -19 dB de SNR_q et -3 dB de Ge a 12 bits,C1
+R3,DA,S03,"Chemin critique de A3 dans l'addition (ssum -> rcy_reg, 17 niveaux de LUT)",REFINED,Hypothese a tester: mapper la somme des 5 produits sur la cascade des DSP48 (PCIN) pour raccourcir ce chemin; non teste,C1

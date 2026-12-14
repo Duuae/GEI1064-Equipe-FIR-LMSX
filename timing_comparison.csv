@@ -1,0 +1,5 @@
+architecture,target_clock_ns,critical_path_ns,wns_ns,estimated_fmax_mhz,startpoint,endpoint,logic_levels,dominant_operator_chain,timing_pass,note
+A0,10.0,7.857,2.143,127.3,ARG/CLK,y_out[0],4,5 multiplications DSP + chaine d addition (cascade DSP48) -> sortie y,PASS,flot VHDL-Vivado; critical_path = target - WNS; datapath_delay=7.314
+A1,10.0,22.555,-12.555,44.3,w_reg[4][4]/C,w_reg[0][10]/S,54,registre w -> mult w*x -> chaine 4 additions -> soustraction e -> decalage mu -> mult g*x -> addition -> registre w (boucle LMS),FAIL,flot VHDL-Vivado; critical_path = target - WNS; datapath_delay=22.144
+A2,10.0,15.111,-5.111,66.2,ARG/CLK,ge_reg[0][11]/S,33,mult (DSP) -> chaine d additions -> conversion y -> soustraction e -> decalage g -> registre ge,FAIL,flot VHDL-Vivado; critical_path = target - WNS; datapath_delay=14.681
+A3,10.0,8.928,1.072,112.0,ssum/CLK,rcy_reg[0]/S,17,chaine d additions (somme ssum) -> conversion y -> registre RCy,PASS,flot VHDL-Vivado; critical_path = target - WNS; datapath_delay=8.492

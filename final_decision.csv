@@ -1,0 +1,11 @@
+criterion,selected_architecture,selected_precision,measured_value,comparison_reference,engineering_interpretation
+Chemin critique,A3_FINAL,P1 Q2.12 ROUND SAT,9.197 ns (WNS +0.803 a 10 ns),A1: 22.555 ns; A3 16 bits: 8.928 ns,-59.2 % contre A1; la reduction de largeur n'a pas ameliore le timing (ecart du meme ordre que le bruit de placement-routage)
+Fmax,A3_FINAL,P1,108.7 MHz,A1: 44.3 MHz,x2.45 contre A1
+Gain total G_CP (16 bits),A3,P0 Q2.14,60.4 %,A1,RLA 33.0 % puis retiming 40.9 % du restant
+"Erreur d'equivalence A2-A3 (Emax y, e, w)",A3,P0,0,A2,Equivalence exacte; A3 = A2 decale de 2 cycles
+Ge (gain d'erreur),A3_FINAL,P1,24.96 dB,A1: 24.24 dB; haute precision: 24.97 dB,Convergence conservee
+SNR de quantification,A3_FINAL,P1 ROUND,63.17 dB,P0: 77.54 dB; P2 ROUND: 51.68 dB; P1 TRUNC: 43.78 dB,L'arrondi vaut 19 dB contre la troncature
+Overflow,A3_FINAL,P1 saturation,N_overflow = 0,wrap-around: identique sur ce jeu,Saturation retenue car w0 atteint 1.68 sur +-2
+Ressources,A3_FINAL,P1,"592 LUT, 239 FF, 10 DSP","A1: 664 LUT, 112 FF, 10 DSP; P0: 661/273/10",FF +113 % contre A1: cout du retiming; LUT -11 % contre A1 et -10 % contre P0
+Latence,A3_FINAL,P1,2 cycles,A1: 0,Cout accepte: le filtre adaptatif tolere ce delai
+Comparaison cross-flow,A3,P0,112 Msps contre 45.6 Msps (HLS S3) et 35.9 (S1),Lab A reproduit,Comparabilite B/C: l'ecart n'est pas attribuable a l'outil seul

@@ -1,0 +1,13 @@
+wbs,task,role,hours,rate,cost,assumption_evidence,owner,revision_comment
+1.1,"Spécification IP et interfaces (A3_FINAL, Q2.12)",E,16,100,1600,A3_FINAL fixé; format 14 bits mesuré (chap. 11),A assigner,Estimation initiale
+1.2,"Packaging IP (component.xml, métadonnées)",E,24,100,2400,Pratique Vivado IP packager,A assigner,Estimation initiale
+1.3,Interface AXI4-Stream/AXI4-Lite et registres,E,40,100,4000,Données 14 bits; latence 2 cycles connue,A assigner,Estimation initiale
+1.4,Intégration Zynq / IP Integrator,E,32,100,3200,"Une IP, un domaine d'horloge",A assigner,Estimation initiale
+1.5,Clocking et reset,E,16,100,1600,"Timing fermé à 10 ns avec marge +0,8 ns (P1)",A assigner,Estimation initiale
+1.6,Génération du bitstream,E,12,100,1200,Flot standard,A assigner,Estimation initiale
+1.7,Logiciel / driver,E,32,100,3200,Pilote bare-metal simple,A assigner,Estimation initiale
+1.8,"Validation matérielle (banc, essais)",T,40,60,2400,Comparaison bit à bit avec modèles,A assigner,Estimation initiale
+1.9,"Régression automatique (A0–A3, P0–P2)",E,24,100,2400,"2000 échantillons, 0 écart vérifié",A assigner,Estimation initiale
+1.10,Documentation et provenance,E,24,100,2400,"Rapport, README, PROVENANCE",A assigner,Estimation initiale
+1.11,Gestion technique et revues,E,16,100,1600,Suivi d'équipe,A assigner,Estimation initiale
+1.12,Contournement de la licence Model Composer (VHDL à la main),E,0,100,0,Licence Sysgen absente au départ (évaluation obtenue ensuite); flot VHDL écrit à la main,A assigner,Estimation initiale

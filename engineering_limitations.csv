@@ -1,0 +1,7 @@
+id,limitation,possible_consequence,mitigation,status
+L1,Jeu de donnees provisoire (pas le jeu officiel),"Les valeurs de precision, Ge et MSE peuvent changer",Refaire chapter11 et les CSV avec le jeu officiel,open
+L2,"HDL Model Composer genere avec une licence d'evaluation (90 j); valeurs absolues differentes du VHDL ecrit a la main (ex. A3 6.97 ns contre 8.93 ns) et HDL MC non co-simule; A1 et A2 ne tiennent pas 10 ns dans ce flot",Le flot de reference du rapport reste le VHDL; le flot MC sert de contre-verification; horloge du Hub MC (20 ns) differente de la contrainte (10 ns),"Equivalence bit a bit VHDL/modeles (xsim, GHDL); gains relatifs coherents (RLA 29.5 % contre 33.0 %); co-simuler le HDL MC",open
+L3,"Timing mesure hors contexte (OOC), sans entrees/sorties reelles ni validation materielle",Fmax peut etre different dans un systeme complet,Integrer dans un systeme et verifier sur carte,open
+L4,Overflow teste seulement sur 2000 echantillons; w0 atteint 1.68 sur une plage de +-2,Un autre signal pourrait saturer,Garder la saturation; retester sur de nouvelles donnees,open
+L5,Puissance non mesuree,Impact energetique inconnu,Utiliser report_power avec un SAIF,open
+L6,Variation de placement-routage de l'ordre de 1 ns,Differences P0/P1/P2 non significatives,Repeter avec plusieurs seeds,open

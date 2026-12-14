@@ -1,0 +1,5 @@
+arch,flow,part,clock_constraint_ns,Tcp_est_ns,Fmax_est_MHz,WNS_ns,LUT,FF,DSP,BRAM,latency_cycles,Ge_dB,validation,note
+A0,"VHDL-Vivado (ecrit a la main, meme arithmetique que Model Composer)",xc7k160tfbg676-3,10.0,7.857,127.3,2.143,0,32,5,0,0,NA,0 ecart vs MATLAB virgule fixe,donnees provisoires; Tcp = 10 - WNS
+A1,"VHDL-Vivado (ecrit a la main, meme arithmetique que Model Composer)",xc7k160tfbg676-3,10.0,22.555,44.3,-12.555,664,112,10,0,0,24.24,0 ecart vs MATLAB virgule fixe,donnees provisoires; Tcp = 10 - WNS
+A2,"VHDL-Vivado (ecrit a la main, meme arithmetique que Model Composer)",xc7k160tfbg676-3,10.0,15.111,66.2,-5.111,664,304,10,0,0,24.97,0 ecart vs MATLAB virgule fixe,donnees provisoires; Tcp = 10 - WNS
+A3,"VHDL-Vivado (ecrit a la main, meme arithmetique que Model Composer)",xc7k160tfbg676-3,10.0,8.928,112.0,1.072,661,273,10,0,2,24.97,"0 ecart vs A2 (y,e decales de 2 cycles; poids identiques)",donnees provisoires; Tcp = 10 - WNS

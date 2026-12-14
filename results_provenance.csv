@@ -1,0 +1,7 @@
+result,file,generated_by,tool_version,inputs,type,origin
+Timing/ressources A0-A3,03_TIMING_RESOURCES/A*_timing_summary.rpt,Vivado batch (VHDL a la main),Vivado 2022.2,VHDL/*.vhd,brut,equipe
+Statistiques chapitre 11,01_CSV/chapter11_*.csv,chapter11_crosscheck.py,Python 3,A3 emulation entiere,derive,equipe
+Synthese P0-P2,01_CSV/chapter11_hardware.csv,Vivado batch,Vivado 2022.2,VHDL/prec/*,brut puis table,equipe
+Reproduction cross-flow,04_CROSS_FLOW/reports_reproduced/,Vitis HLS / Vivado,2022.2,Lab A3 et B3,brut,enseignant (code des labs) + equipe
+NRE et economie,07_ECONOMICS_RESEARCH/NRE_Workbook.xlsx,openpyxl,-,hypotheses,estimation,equipe (hypotheses a valider)
+Modeles A0-A3,00_MODELS/*.slx,Model Composer 2022.2,R2021b,build_A*.m,brut,equipe

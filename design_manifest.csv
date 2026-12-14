@@ -1,0 +1,6 @@
+architecture,model,vhdl,csv,vivado_report,version_or_commit,date,status
+A0,00_MODELS/A0.slx,03_TIMING_RESOURCES/fir_a0.vhd,01_CSV/A0_signals.csv,03_TIMING_RESOURCES/A0_timing_summary.rpt,commit a renseigner,2026-12-12,mesure
+A1,00_MODELS/A1.slx,03_TIMING_RESOURCES/lms_a1.vhd,01_CSV/A1_signals.csv,03_TIMING_RESOURCES/A1_timing_summary.rpt,commit a renseigner,2026-12-12,mesure
+A2,00_MODELS/A2.slx,03_TIMING_RESOURCES/lms_a2.vhd,01_CSV/A2_signals.csv,03_TIMING_RESOURCES/A2_timing_summary.rpt,commit a renseigner,2026-12-12,mesure
+A3,00_MODELS/A3.slx,03_TIMING_RESOURCES/lms_a3.vhd,01_CSV/A3_signals.csv,03_TIMING_RESOURCES/A3_timing_summary.rpt,commit a renseigner,2026-12-12,mesure
+A3_FINAL (P1),-,03_TIMING_RESOURCES/precision_vhdl/P1R,01_CSV/chapter11_hardware.csv,03_TIMING_RESOURCES/precision_results/P1R,commit a renseigner,2026-12-12,mesure

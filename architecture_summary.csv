@@ -1,0 +1,5 @@
+architecture,critical_path_ns,wns_ns,fmax_mhz,latency_cycles,lut,ff,dsp,bram,max_output_error,mse_output,max_error_difference,mse_error,max_weight_difference,note
+A0,7.857,2.143,127.3,0,0,32,5,0,0.0,0.0,NA,NA,NA,"mse_error = moyenne de e^2 (MATLAB, 2000 echantillons); erreurs MATLAB-MC apres alignement de latence"
+A1,22.555,-12.555,44.3,0,664,112,10,0,0.0,0.0,0.0,0.003250462805852294,0.0,"mse_error = moyenne de e^2 (MATLAB, 2000 echantillons); erreurs MATLAB-MC apres alignement de latence"
+A2,15.111,-5.111,66.2,0,664,304,10,0,0.0,0.0,0.0,0.0038130943607538937,0.0,"mse_error = moyenne de e^2 (MATLAB, 2000 echantillons); erreurs MATLAB-MC apres alignement de latence"
+A3,8.928,1.072,112.0,2,661,273,10,0,0.0,0.0,0.0,0.0038130943607538937,0.0,"mse_error = moyenne de e^2 (MATLAB, 2000 echantillons); erreurs MATLAB-MC apres alignement de latence"
